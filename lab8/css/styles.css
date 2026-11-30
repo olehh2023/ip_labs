@@ -1,0 +1,229 @@
+@charset "UTF-8";
+/* Змінні кольорів */
+/* Змінні розмірів шрифтів */
+/* Інші змінні */
+/* Мапа брейкпоінтів */
+/* Міксина для медіа-запитів */
+/* Міксина для контейнерів */
+/* Міксина для анімації карток */
+/* Загальні стилі */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.top-bar {
+  background-color: #29245c;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  font-size: 16px;
+}
+@media (min-width: 768px) {
+  .top-bar {
+    font-size: 20px;
+  }
+}
+
+/* FEATURED CONTAINER — FLEXBOX */
+#featured_container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+#featured_container .views-view-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 20px;
+}
+#featured_container .row {
+  display: contents;
+}
+#featured_container .views-col {
+  flex: 0 0 100%;
+  min-width: 0;
+  overflow: hidden;
+  animation: fadeIn 0.8s ease;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+#featured_container .views-col:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+#featured_container .views-col:hover img {
+  transform: scale(1.05);
+}
+#featured_container .views-col a {
+  display: block;
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+  text-decoration: none;
+}
+@media (min-width: 576px) {
+  #featured_container .views-col a {
+    height: 280px;
+  }
+}
+@media (min-width: 768px) {
+  #featured_container .views-col a {
+    height: 220px;
+  }
+}
+@media (min-width: 1024px) {
+  #featured_container .views-col a {
+    height: 200px;
+  }
+}
+#featured_container .views-col img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+@media (min-width: 768px) {
+  #featured_container .views-col {
+    flex-basis: calc((100% - 20px) / 2);
+  }
+}
+@media (min-width: 1024px) {
+  #featured_container .views-col {
+    flex-basis: calc((100% - 60px) / 4);
+  }
+}
+#featured_container .shadow_featured {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.1) 75%);
+}
+#featured_container h2 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 15px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.3;
+  text-align: left;
+  z-index: 1;
+}
+
+/* НОВИНИ УНІВЕРСИТЕТУ — GRID */
+.main-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.main-container > h2 {
+  text-align: center;
+  color: #007b9e;
+  font-size: 22px;
+  font-weight: normal;
+  margin-bottom: 25px;
+}
+@media (min-width: 768px) {
+  .main-container > h2 {
+    font-size: 26px;
+  }
+}
+.main-container .news-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+  gap: 25px;
+}
+@media (min-width: 768px) {
+  .main-container .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .main-container .news-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.main-container .news-grid .news-card {
+  background-color: #f2f2f2;
+  overflow: hidden;
+  animation: fadeIn 0.8s ease;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.main-container .news-grid .news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.main-container .news-grid .news-card:hover img {
+  transform: scale(1.05);
+}
+.main-container .news-grid .news-card .news-image {
+  position: relative;
+  overflow: hidden;
+}
+.main-container .news-grid .news-card .news-image img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+@media (min-width: 576px) {
+  .main-container .news-grid .news-card .news-image img {
+    height: 260px;
+  }
+}
+@media (min-width: 768px) {
+  .main-container .news-grid .news-card .news-image img {
+    height: 170px;
+  }
+}
+.main-container .news-grid .news-card .news-image time {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  font-size: 12px;
+  padding: 5px 10px;
+}
+.main-container .news-grid .news-card h3 {
+  padding: 15px;
+  color: #007b9e;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* АНІМАЦІЯ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* FOOTER */
+footer {
+  background-color: #29245c;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/*# sourceMappingURL=styles.css.map */
