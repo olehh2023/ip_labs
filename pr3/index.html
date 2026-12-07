@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Trivia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h1>Welcome to World Trivia!</h1>
+            <p>
+                Explore interesting facts from around the world,
+                discover new information and test your knowledge
+                in different categories.
+            </p>
+        </section>
+
+        <section id="trivia">
+            <h2>Interesting Trivia</h2>
+
+            <article class="trivia-item" id="geography">
+                <img src="images/geography.jpg"
+                     alt="Mount Everest">
+                <div>
+                    <h3>Geography</h3>
+                    <p>Mount Everest is the highest mountain
+                       above sea level in the world.</p>
+                </div>
+            </article>
+
+            <article class="trivia-item" id="history">
+                <img src="images/history.jpg"
+                     alt="Ancient Egyptian pyramids">
+                <div>
+                    <h3>History</h3>
+                    <p>The Great Pyramid of Giza is the only
+                       surviving Wonder of the Ancient World.</p>
+                </div>
+            </article>
+
+            <article class="trivia-item" id="science">
+                <img src="images/science.jpg"
+                     alt="Planet Earth from space">
+                <div>
+                    <h3>Science</h3>
+                    <p>Light from the Sun takes approximately
+                       eight minutes to reach Earth.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="categories">
+            <h2>Categories</h2>
+            <ul class="category-list">
+                <li><a href="#geography">Geography</a></li>
+                <li><a href="#history">History</a></li>
+                <li><a href="#science">Science</a></li>
+            </ul>
+        </section>
+
+        <section id="scores">
+            <h2>Top Scores</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <caption class="sr-only">
+                        World Trivia leaderboard
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Rank</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Score</th>
+                            <th scope="col">Country</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Alex</td>
+                            <td>980</td>
+                            <td>Ukraine</td>
+                            <td>Geography</td>
+                            <td>2026-12-01</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>John</td>
+                            <td>950</td>
+                            <td>USA</td>
+                            <td>History</td>
+                            <td>2026-12-02</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Anna</td>
+                            <td>920</td>
+                            <td>Germany</td>
+                            <td>Science</td>
+                            <td>2026-12-03</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>David</td>
+                            <td>890</td>
+                            <td>Canada</td>
+                            <td>Geography</td>
+                            <td>2026-12-04</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="subscribe">
+            <h2>Puzzle of the Day</h2>
+            <p>Subscribe to receive a new puzzle every day!</p>
+
+            <button class="subscribe-btn" type="button"
+                    onclick="alert('Subscription demo completed!')">
+                Subscribe Now
+            </button>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Have any questions? Send us a message.</p>
+
+            <form onsubmit="event.preventDefault(); alert('Message demo completed!'); this.reset();">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name"
+                       name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message"
+                          rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 World Trivia. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
